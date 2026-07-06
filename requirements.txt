@@ -1,0 +1,5 @@
+whisperx
+torch
+torchvision
+torchaudio
+python-dotenv
